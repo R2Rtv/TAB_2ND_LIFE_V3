@@ -8,7 +8,7 @@ https://www.playground.ru/they_are_billions/file/they_are_billions_vtoraya_zhizn
 https://www.moddb.com/mods/they-are-billions-2nd-life/downloads/tab2life-slm
 
 
-🔥 Danger Vanilla TAB Campaign Mod 🔥
+🔥 Danger Vanilla TAB Campaign Mod v1.0.00 🔥
 🎯 GOOGLE DRIVE
 https://drive.google.com/file/d/15ZhRCRFwr6O__UKo5QWqUs17QIHsOGSY/view?usp=sharing
 

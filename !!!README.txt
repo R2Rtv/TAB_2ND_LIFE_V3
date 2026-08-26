@@ -1,5 +1,6 @@
-🔥 They Are Billions 2nd Life Mod v3.1.37 🔥
+🔥 They Are Billions Mods 🔥
 
+🔥 Second Life Mod v3.1.37 🔥
 🎯 GOOGLE DRIVE
 https://drive.google.com/file/d/1-myrHn5qXzhAkJ77ckt1tVAYMu_6qYMu/view?usp=sharing
 🎯 PLAYGROUND
@@ -7,11 +8,9 @@ https://www.playground.ru/they_are_billions/file/they_are_billions_vtoraya_zhizn
 🎯 MODDB
 https://www.moddb.com/mods/they-are-billions-2nd-life/downloads/tab2life-slm
 
-
-🔥 Danger Vanilla TAB Campaign Mod v1.0.00 🔥
+🔥 Danger Vanilla Campaign Mod v1.0.00 🔥
 🎯 GOOGLE DRIVE
 https://drive.google.com/file/d/15ZhRCRFwr6O__UKo5QWqUs17QIHsOGSY/view?usp=sharing
-
 
 🔥 Contacts 🔥
 🎯 DISCORD
